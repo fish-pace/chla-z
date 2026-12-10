@@ -74,6 +74,24 @@
       margin: 1rem 0;
     }
 
+    .announce {
+      background: #fff8e6;
+      border: 1px solid #f0d58a;
+      border-left: 6px solid #e0a800;
+      padding: 1rem 1.2rem;
+      border-radius: 6px;
+      margin: 1.5rem 0 0.5rem;
+    }
+
+    .announce h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.3rem;
+    }
+
+    .announce p {
+      margin: 0.4rem 0;
+    }
+
     pre {
       background: #f4f4f4;
       padding: 0.8rem 1rem;
@@ -97,6 +115,21 @@
     <span class="badge">NOAA</span>
   </div>
 
+  <!-- AGU26 note: the poster's QR code points to this page. -->
+  <div class="announce">
+    <h2>Here from the AGU26 poster?</h2>
+    <p>
+      Holmes, E. E. (2026). Revealing Subsurface Chlorophyll-a Structure in the Ocean Using Hyperspectral
+      Ocean Color Data, In Situ Measurements, and Machine Learning. Poster A43L-0047, AGU Annual Meeting
+      (AGU26), San Francisco, CA, 10 December 2026.
+      <a href="agu26-poster.pdf" target="_blank">Download the poster (PDF)</a>
+    </p>
+    <p>
+      <strong>CHLA-Z is being updated</strong> with in-situ chlorophyll profiles from OOI and IOOS gliders,
+      as explored in the poster. The dataset currently linked on this page was trained on BGC-Argo profiles only.
+    </p>
+  </div>
+
   <div class="columns">
     <div class="column">
       <h2>Description</h2>
@@ -105,7 +138,7 @@
         CHLA-Z is a global gridded dataset providing estimates of chlorophyll-a concentration as a function of depth
         (0–200 m) on a regular latitude/longitude grid, along with derived vertical-structure metrics.
         The product is generated using a boosted regression tree (BRT) model trained on PACE OCI Level-3 mapped
-        remote-sensing reflectances (Rrs) and in-situ chlorophyll profile observations from Bio-Argo and OOI.
+        remote-sensing reflectances (Rrs) and in-situ chlorophyll profile observations from BGC-Argo.
       </p>
 
       <ul>
